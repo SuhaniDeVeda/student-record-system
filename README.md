@@ -1,0 +1,2 @@
+# student-record-system
+# Student Record System (C++)  > Project Overview A simple program to store and display student details using structures.  > Features - Stores student ID, name, and marks - Displays all records clearly  > Tech Used - C++  > Learning Outcome - Structures in C++ - Arrays and data handling - Input/output handling  > Future Improvements - Add search and update functionality - Store data permanently using files
